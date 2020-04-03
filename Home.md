@@ -22,4 +22,4 @@ Game screen
 
 Game Flowchart
 
-[[images/BattleShipFlowchart.png]]
+[[images/BattleshipFlowchart.png]]
