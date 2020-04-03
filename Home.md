@@ -14,14 +14,9 @@ Below are images for the Game Screen of the Battleship game along side with the 
 
 Game screen
 
+The game screen below is a rough sketch of how the game will appear for both players involve in the game.
+
 [[images/BattleShipGameScreen.png]]
-
-
-
-
-
-
-
 
 
 
@@ -29,3 +24,16 @@ Game screen
 Game Flowchart
 
 [[images/BattleshipFlowchart.png]]
+
+
+## 4. Flowchart Explanation
+
+1) The game first starts of with displaying the main menu to the players whereby they are presented with
+ 3 options which are about, how to play and play. The players can switch in between the options going to their selected directory and then back to the main menu. The players can also have the option to stop the program if they would like 
+
+2) Next, when the player presses the play button, the player will then be greeted with process of the gameboard being setup. From there, players could also have the option to quit if they would like to do so and will then return to the main menu of the game.
+
+3) Continuing on, once the game board is setup, the players are then able to play
+
+4) Once the game is over, the players have the option to choose either to play again or to quit the game. If the players decide to play again, they will then be presented back to the game board setup awaiting for the next round. If they decide not to play anymore, the players would then be redirected back to the main menu.
+
